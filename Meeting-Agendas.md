@@ -36,3 +36,5 @@ General Items
 *	Allocate two team members to check coding standards. They should come up with at-least 2 coding standards.
 
 *	Allocate one/two team members to check documentation tool. They should come up with 1/2 tools (with details of how to use the tool) for documentation of source code.
+
+[Meeting Agendas][Meeting Minutes]
