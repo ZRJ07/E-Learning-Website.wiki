@@ -39,9 +39,13 @@ General Items
 
 
 # Meeting Minute-01
+
 Date/Location: 30/10/2019, NSU Study Hall
+
 Attendees: Md. Rifat Hasan(RH), Syed Md. Zishan Ali(ZA), Md.   Oahiduzzaman Mondol Zihad(OZ)
+
 Start Time: 10.30am
+
 End Time: 11.30am
 
 Decisions
@@ -56,11 +60,17 @@ Decisions
 Actions
 =======
 
-Action	Allocated team member(s)	Deadline	Outcome
-Action-1	         RH	          30/10/2019	Done
-Action-2	         RH	          30/10/2019	Done
-Action-3	         OZ	          30/10/2019	Done
-Action-4	         OZ	          30/10/2019	Done
-Action-5	       ZA,RH	          30/10/2019	Doing
-Action-6	       ZA,OZ	          02/11/2019	Doing
+Action	            Allocated team member(s)	       Deadline	         Outcome
+
+Action-1	         RH	                      30/10/2019	Done
+
+Action-2	         RH	                      30/10/2019	Done
+
+Action-3	         OZ	                      30/10/2019	Done
+
+Action-4	         OZ	                      30/10/2019	Done
+
+Action-5	       ZA,RH	                      30/10/2019	Doing
+
+Action-6	       ZA,OZ	                      02/11/2019	Doing
 
