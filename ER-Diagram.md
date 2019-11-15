@@ -1,0 +1,1 @@
+ER Diagram is designed using LucidChart.
