@@ -23,5 +23,16 @@ hyperlinked PDF, compressed HTML, and Unix man pages. The documentation is extra
 
 
 
+def maxNum(arr,n): 
+    
+    max = arr[0] 
+  
+    for i in range(1, n): 
+        if arr[i] > max: 
+            max = arr[i] 
+    return max
+
+
+
 
 
