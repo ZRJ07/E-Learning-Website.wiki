@@ -32,6 +32,9 @@ def maxNum(arr,n):
             max = arr[i] 
     return max
 
+class Math:
+    def__init__(self)
+        print("constructor")
 
 
 
