@@ -23,15 +23,15 @@ hyperlinked PDF, compressed HTML, and Unix man pages. The documentation is extra
 
 Documentation for Prime Number and Maximum Number:- 
 
-## @package pyexample
-#  Documentation for this module.
-#
-#  Details Description
+  ## @package pyexample
+  #  Documentation for this module.
+  #
+  #  Details Description
 
-Documentation for a class.
-#
-#  Brief Description for Math class.
-class Math:
+  Documentation for a class.
+  #
+  #  Brief Description for Math class.
+  class Math:
     
     ## __init__ is the constructor for a class.
     ## The self parameter refers to the instance of the object
