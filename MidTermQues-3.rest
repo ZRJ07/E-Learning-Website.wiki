@@ -1,4 +1,8 @@
-`def primeNum(n):
+class Math:
+    def__init__(self)
+     print("constructor")
+
+    `def primeNum(n):
     if n > 1:
         for i in range(2, n // 2):
             if (n % i) == 0:
@@ -8,19 +12,13 @@
     else:
         return True`
 
- class Math:
-    def__init__(self)
-     print("constructor")
+ 
 
-
-
-
-
-def maxNum(arr,n): 
+    def maxNum(arr,n): 
     
-    max = arr[0] 
+        max = arr[0] 
   
-    for i in range(1, n): 
-        if arr[i] > max: 
-            max = arr[i] 
-    return max
+        for i in range(1, n): 
+            if arr[i] > max: 
+               max = arr[i] 
+        return max
