@@ -1,8 +1,8 @@
-* Wiki
+**Wiki**
 
 * [Home](https://github.com/ZRJ07/E-Learning-Website/wiki)
 
-* About The Project
+**About The Project**
 
 * [Coding Standard](https://github.com/ZRJ07/E-Learning-Website/wiki/Coding-Standard)
 * [Database Schema](https://github.com/ZRJ07/E-Learning-Website/wiki/Database-Schema)
