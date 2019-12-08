@@ -1,43 +1,7 @@
 
                            **Project Name: Online Learning Platform**
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 **Software Requirements Specification**
-
-Document
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 	Date: 28/10/2019
 
 **Contents**
@@ -75,6 +39,9 @@ Document
 4.3 Technical Process	                5
 
 **5. User Story**	                5
+
+5.1 User Story Confirmation             6
+
 
  
 **1. Introduction**
@@ -174,3 +141,143 @@ Framework: We will use Bootstrap as front-end framework and Django in the Backen
 
 
 ***
+
+**5.1: User Story Confirmation**
+
+Task ID 4: As a user, I want to view page contents, features and go through the whole site.
+
+*Confirmation: 
+1. Home Page Access-
+    - Application should have responsive interface.
+    - Must have a domain name.
+    - Accessible and easygoing user interface. 
+    - Good template design with good contents and features. 
+    - Website hosting.
+2. Error 404-
+    - Incorrect domain name. 
+    - Not in service.
+    - Website under construction. 
+
+Task ID 2: As a user, I want to able to register and log into my account
+1. (a) Success to registration-
+    - Must have an email address
+    - Valid username and password
+    - Ticked "Agree" to the terms and conditions
+
+   (b) Registration Failed-
+    - Invalid Email address
+    - Password must contain uppercase letter and special character
+    - Unticked "Agree" to the terms and condition
+2. (a) Success to login
+    - Ticked "Remember Me" to store cookie.
+    - Unticked "Remember Me" to direct access the homepage by registered Email ID and Password
+   (b) Login Failed
+    - Invalid Email ID
+    - Incorrect password 
+
+Task ID 3: As an admin, I want to take control and view users activity.
+
+*Confirmation: 
+1. Admins can- 
+    - Log into any user’s account.
+    - Run reports to monitor account activity.
+    - Place all users in a group to manage their access permission.
+    - Controlling feature and data access.
+    - Specify user’s storage allocation. 
+
+Task ID 1: As a content developer, want a system for easily design and upload contents
+
+*Confirmation: 
+1. Front-End-Development-
+    - HTML, CSS, Javascript for design.
+    - Using Atom or Sublime Text Editor tools. 
+    - Framework -> Bootstrap
+
+2. Back-End-Development-
+    - Python, PostgreSQL/MySQL
+    - Using Atom or Sublime Text Editor tools.
+    - Framework -> Django.
+
+
+Task ID 6: As a user of the site, it must have high security and easy payment gateway.
+
+*Confirmation: 
+1. Successful Payment Gateway- 
+    - User must be logged in.
+    - Add Credit or Debit Card.
+                  - Card Number
+                  - Expiry Date
+                  - Security Code
+    - Add Paypal Account.
+    - Add Payoneer Account.
+
+2. Payment Unsuccessful- 
+    - Invalid Card Number.
+    - Invalid Paypal/Payoneer Account.
+    - Insufficient balance.
+
+Task ID 10: As a student, will be able to save my progress.
+
+*Confirmation: 
+1. To save data- 
+    - Students have to enroll at least one course. 
+    - Save partial result or update saved result. 
+    - Allow users to save their progress. 
+    - Save the data end user’s local browser cache. 
+    - Upload any file. 
+
+2. Student cannot save data- 
+    - Don’t have any enrolled courses. 
+
+
+Task ID 8: As a student, will be able show my skill sets and completed courses to others in my profile.
+
+*Confirmation: 
+1. Each student can show other students profile activity- 
+    - Every student must logged into their account. 
+    - Only show their activity who is completed at least one course. 
+    - Showing skill sets by 5 star rating.
+
+2. No activity have been showed-
+    - who cannot complete at least one course. 
+
+
+Task ID 7: As a user, I want to be able to ask questions to the forum.
+
+*Confirmation: 
+1. Asking questions to the forum-
+    - Users should be registered. 
+    - Users must be logged into their account. 
+    - Student or Mentor can ask questions. 
+
+2. No Forum option-
+    - Who is not registered. 
+    - Who is not in logged in. 
+
+
+Task ID 9: As a user, I want to write blogs and share resources.
+
+*Confirmation: 
+1. Write blogs and share resources-
+    - Users must be logged in.
+    - Users can write something into their account page.
+    - Every user can read the blog. 
+    - Share resources by uploading files. 
+
+2. Error Occurred: 
+    - Unregistered User.
+    - Files exceed the maximum size. (Max: 50MB) 
+
+
+Task ID 5: As a student, I want to be able to chat we the course creator or a mentor.
+
+*Confirmation: 
+1. Chat between student and mentor-
+    - Different interfaces for student and teacher.
+    - Student must enroll a course.
+    - Student and teacher can chat while both of them are in online. 
+
+2. No chat option-
+    - If student doesn’t enroll any courses.
+    - After completion the course, they cannot chat with each other. 
+
