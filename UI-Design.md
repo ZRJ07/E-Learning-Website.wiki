@@ -9,3 +9,5 @@
 ![course_inside](https://github.com/ZRJ07/E-Learning-Website/blob/master/course_inside.jpg)
 
 ![subjects](https://github.com/ZRJ07/E-Learning-Website/blob/master/subjects.jpg)
+
+![after_enroll](https://github.com/ZRJ07/E-Learning-Website/blob/master/after_enroll.jpg)
