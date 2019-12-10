@@ -11,11 +11,9 @@ Identifiers used in the standard library must be ASCII compatible as described i
 Modules should have short, all-lowercase names. Underscores can be used in the module name if it improves readability. Python packages should also have short, all-lowercase names, although the use of underscores is discouraged.
 
 ### Class Names
-Class names should normally use the CapWords convention.
+Class names should normally use the Camel Casing convention.
 
 The naming convention for functions may be used instead in cases where the interface is documented and used primarily as a callable.
-
-Note that there is a separate convention for builtin names: most builtin names are single words (or two words run together), with the CapWords convention used only for exception names and builtin constants.
 
 ### Type Variable Names
 Names of type variables introduced in PEP 484 should normally use CapWords preferring short names: T, AnyStr, Num. It is recommended to add suffixes _co or _contra to the variables used to declare covariant or contravariant behavior correspondingly:
@@ -58,6 +56,44 @@ Python mangles these names with the class name: if class Foo has an attribute na
 
 ### Constants
 Constants are usually defined on a module level and written in all capital letters with underscores separating words. Examples include MAX_OVERFLOW and TOTAL.
+
+### Indentation
+Use 4 spaces per indentation level.
+
+Continuation lines should align wrapped elements either vertically using Python's implicit line joining inside parentheses, brackets and braces, or using a hanging indent [7]. When using a hanging indent the following should be considered; there should be no arguments on the first line and further indentation should be used to clearly distinguish itself as a continuation line.
+
+### Pet Peeves
+ Avoid extraneous whitespace in the following situations:
+  * Immediately inside parentheses, brackets or braces.
+  * Between a trailing comma and a following close parenthesis.
+  * Immediately before a comma, semicolon, or colon
+
+# Comments
+Comments that contradict the code are worse than no comments. Always make a priority of keeping the comments up-to-date when the code changes!
+
+Comments should be complete sentences. The first word should be capitalized, unless it is an identifier that begins with a lower case letter (never alter the case of identifiers!).
+
+Block comments generally consist of one or more paragraphs built out of complete sentences, with each sentence ending in a period.
+
+You should use two spaces after a sentence-ending period in multi- sentence comments, except after the final sentence.
+
+When writing English, follow Strunk and White.
+
+Python coders from non-English speaking countries: please write your comments in English, unless you are 120% sure that the code will never be read by people who don't speak your language.
+
+### Block Comments
+Block comments generally apply to some (or all) code that follows them, and are indented to the same level as that code. Each line of a block comment starts with a # and a single space (unless it is indented text inside the comment).
+
+Paragraphs inside a block comment are separated by a line containing a single #.
+
+### Inline Comments
+Use inline comments sparingly.
+
+An inline comment is a comment on the same line as a statement. Inline comments should be separated by at least two spaces from the statement. They should start with a # and a single space.
+
+Inline comments are unnecessary and in fact distracting if they state the obvious. 
+
+
 
 ### Designing for Inheritance
 Always decide whether a class's methods and instance variables (collectively: "attributes") should be public or non-public. If in doubt, choose non-public; it's easier to make it public later than to make a public attribute non-public.
