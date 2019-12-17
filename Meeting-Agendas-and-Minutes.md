@@ -4,16 +4,14 @@ Date : 30-October-2019
 Time : 10:00 am
 Location: NSU Study Hall
 
-Information Updates/Reminders
-
+### Information Updates/Reminders
 =============================
 *	The next 6-8 weeks, we are going to work on a project E-Learning Platform.
 
 
 *	Everyone should be able to use git, github wiki’s, Trello, Slack.
 
-Decisions Needed
-
+### Decisions Needed
 ================
 
 *	Decision about the programming language that the team will use in the project.
@@ -21,8 +19,7 @@ Decisions Needed
 *	Decision about the tools/frameworks (for implementation purposes) that the team will use in the project.
 
 
-General Items
-
+### General Items
 =============
 
 *	Need a Trello board created for this project and team. Actions and other details will be posted there. Columns used need to be decided. Someone needs to create and invite other team members.
@@ -47,7 +44,7 @@ Start Time: 10.30am
 
 End Time: 11.30am
 
-Decisions
+### Decisions
 =========
 * Everyone has to create a Trello account and join the board. One has to create a board and invite everyone.
 
@@ -61,7 +58,7 @@ Decisions
 
 * For coding standard, we have to find appropriate tools and procedure for our project. 
 
-Actions
+### Actions
 =======
 
 |Action|	           Allocated team member(s)|	  Deadline|	 Outcome|
@@ -82,15 +79,13 @@ Actions
 
 Date/Location: 02-November-2019 at 01:00pm in NSU Study Hall
 
-Information Updates/Reminders
-
+### Information Updates/Reminders
 =============================
 *	We have joined git, github, slack and trello.
 *	SRS has been updated.
 *	Github wiki page has been created.
 
-Decisions Needed
-
+### Decisions Needed
 ================
 
 *	Decision about the programming language that the team will use in the project.
@@ -104,8 +99,7 @@ Decisions Needed
 *	Decisions about the functions we are going to implement in this project.
 
 
-General Items
-
+### General Items
 =============
 
 *	Members who were assign to bring proposal about coding standards have to come up with the detail discussion.
@@ -129,7 +123,7 @@ Start Time: 01:00pm
 
 End Time: 2:00pm
 
-Decisions
+### Decisions
 =========
 * In the project we will use Python for backend and for frontend we use HTML,CSS and Javascript.
 
@@ -145,7 +139,7 @@ Decisions
 
 * Discussion on github merge conflicts took place and all are instructed to study the link: https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/resolving-a-merge-conflict-on-github
 
-Actions
+### Actions
 =======
 
 |Action|	Allocated team member(s)|	Deadline|	Status|
@@ -159,5 +153,56 @@ Actions
 |Login,Categories,Blogs|	RH|	09/11/2019|	Doing|
 |Logout,Donate,Payment|	ZA|	09/11/2019|	Doing|
 |Search Option, Enrollement|	OZ|	09/11/2019|	Doing|
+
+
+
+
+# Meeting Agenda
+
+Date: 18-December-2019
+Time: 12:00 pm
+Location: NSU Boy’s Lounge
+
+### Information Updates/Reminders
+=============================
+*	PEP-8 is our coding standard.
+
+
+*	Doxygen is our documentation tool.
+
+*	We are using Django for the backend framework.
+
+*	We are working on several functions for the project.
+
+### Decisions Needed
+================
+
+*	Decision about the Unit Testing tool.
+
+*	Decision about the resource management for the project.
+
+*	Decisions about the final user interface design of the project.
+
+*	Decision about the use of AI in our project.
+
+*	Progress on the use of MVC.
+
+
+### General Items
+=============
+
+*	Need a unit testing tool to test each function. Two members will be assigned to choose a tool and start testing each function.
+
+*	All the resources for the project used as demo have to be organized.
+
+*	The user interface has to be simplified.
+
+*	Each member has to propose at least two AI function for the project and decide any one for implementation.
+
+*	Each member has to verify the MVC format for the assigned functions
+
+
+
+
 
 
