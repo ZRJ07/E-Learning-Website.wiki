@@ -11,7 +11,7 @@ Identifiers used in the standard library must be ASCII compatible as described i
 Modules should have short, all-lowercase names. Underscores can be used in the module name if it improves readability. Python packages should also have short, all-lowercase names, although the use of underscores is discouraged.
 
 ### Class Names
-Class names should normally use the Camel Casing convention.
+Class names should normally use the  Pascal Casing convention.
 
 The naming convention for functions may be used instead in cases where the interface is documented and used primarily as a callable.
 
